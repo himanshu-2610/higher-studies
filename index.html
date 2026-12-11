@@ -1652,6 +1652,389 @@
             border-radius: 14px;
         }
 
+        /* ===== IMPORTANT HIGHLIGHTS & TOP SPLIT LAYOUT ===== */
+        .highlights-layout-grid {
+            display: grid;
+            grid-template-columns: 390px minmax(0, 1fr);
+            gap: 24px;
+            align-items: start;
+            margin-bottom: 35px;
+        }
+
+        .highlights-main-column {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+            min-width: 0;
+        }
+
+        .highlights-main-column .promo-video-section,
+        .highlights-main-column .image-slider-section {
+            margin: 0;
+        }
+
+        .highlights-main-column .slider-container {
+            height: 480px;
+            border-radius: 20px;
+        }
+
+        .important-highlights-card {
+            font-family: 'Roboto', sans-serif;
+            background: #ffffff;
+            border-radius: 14px;
+            overflow: hidden;
+            box-shadow: 0 4px 16px rgba(11, 59, 130, 0.1);
+            border: 1px solid rgba(52, 152, 219, 0.15);
+        }
+
+        .important-highlights-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+            padding: 14px 18px;
+            background: #ffffff;
+            border-bottom: 1px solid rgba(52, 152, 219, 0.2);
+        }
+
+        .important-highlights-title-wrap {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .important-highlights-title-wrap i {
+            color: #185fa5;
+            font-size: 18px;
+        }
+
+        .important-highlights-heading {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            font-size: 1rem;
+            font-weight: 700;
+            color: #0c447c;
+        }
+
+        .highlights-live-badge {
+            background: #0b3b82;
+            color: #ffffff;
+            font-size: 0.7rem;
+            font-weight: 700;
+            letter-spacing: 0.6px;
+            text-transform: uppercase;
+            padding: 3px 9px;
+            border-radius: 999px;
+            flex-shrink: 0;
+        }
+
+        .important-highlights-body {
+            padding: 18px;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .highlight-news-item {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .highlight-news-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            align-self: flex-start;
+            background: rgba(11, 59, 130, 0.08);
+            color: #0b3b82;
+            font-size: 0.75rem;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            padding: 4px 10px;
+            border-radius: 999px;
+            border: 1px solid rgba(11, 59, 130, 0.14);
+        }
+
+        .highlight-news-title {
+            margin: 0;
+            font-family: 'Roboto', sans-serif;
+            font-size: 1.05rem;
+            font-weight: 700;
+            line-height: 1.4;
+            color: #0b3b82;
+        }
+
+        .highlight-news-lead {
+            margin: 0;
+            font-size: 0.92rem;
+            line-height: 1.6;
+            color: #34495e;
+        }
+
+        .highlight-poster-box {
+            position: relative;
+            border-radius: 10px;
+            overflow: hidden;
+            border: 1px solid rgba(52, 152, 219, 0.2);
+            background: #f7faff;
+            cursor: zoom-in;
+        }
+
+        .highlight-poster-box img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+
+        .highlight-poster-hint {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 7px 10px;
+            background: #eef5fc;
+            color: #0c447c;
+            font-size: 0.8rem;
+            font-weight: 600;
+            border-top: 1px solid rgba(52, 152, 219, 0.16);
+        }
+
+        .highlight-block {
+            background: #f8fbff;
+            border: 1px solid rgba(52, 152, 219, 0.18);
+            border-radius: 10px;
+            padding: 13px 14px;
+        }
+
+        .highlight-block-title {
+            margin: 0 0 9px;
+            font-family: 'Roboto', sans-serif;
+            font-size: 0.92rem;
+            font-weight: 700;
+            color: #0c447c;
+            display: flex;
+            align-items: center;
+            gap: 7px;
+        }
+
+        .highlight-block-title i {
+            color: #185fa5;
+            font-size: 0.9rem;
+        }
+
+        .highlight-vacancy-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 7px;
+        }
+
+        .highlight-vacancy-list li {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.88rem;
+            line-height: 1.45;
+            color: #34495e;
+            padding-bottom: 6px;
+            border-bottom: 1px dashed rgba(11, 59, 130, 0.12);
+        }
+
+        .highlight-vacancy-list li:last-child {
+            padding-bottom: 0;
+            border-bottom: none;
+        }
+
+        .highlight-vacancy-count {
+            font-weight: 700;
+            color: #0b3b82;
+            background: rgba(39, 195, 230, 0.16);
+            padding: 2px 9px;
+            border-radius: 999px;
+            white-space: nowrap;
+            flex-shrink: 0;
+        }
+
+        .highlight-total-row {
+            margin-top: 10px;
+            padding: 8px 11px;
+            border-radius: 8px;
+            background: linear-gradient(135deg, #0b3b82, #1a5bb8);
+            color: #ffffff;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 0.9rem;
+            font-weight: 700;
+        }
+
+        .highlight-dates-block {
+            background: #f8fbff;
+            border: 1px solid rgba(52, 152, 219, 0.18);
+            border-radius: 10px;
+            padding: 13px 14px;
+        }
+
+        .highlight-dates-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 6px;
+            font-size: 0.88rem;
+            line-height: 1.45;
+            color: #34495e;
+        }
+
+        .highlight-dates-list li {
+            display: flex;
+            justify-content: space-between;
+            gap: 8px;
+        }
+
+        .highlight-dates-list strong {
+            color: #0b3b82;
+            font-weight: 700;
+            white-space: nowrap;
+        }
+
+        .highlight-advisory-note {
+            margin: 0;
+            font-size: 0.88rem;
+            line-height: 1.6;
+            color: #34495e;
+            background: #f3f7fc;
+            border-left: 3px solid #185fa5;
+            padding: 10px 12px;
+            border-radius: 0 8px 8px 0;
+            display: flex;
+            align-items: flex-start;
+            gap: 8px;
+        }
+
+        .highlight-advisory-note i {
+            color: #185fa5;
+            margin-top: 4px;
+            flex-shrink: 0;
+        }
+
+        .highlight-actions {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .highlight-btn-primary,
+        .highlight-btn-secondary {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 9px 13px;
+            border-radius: 8px;
+            font-family: 'Roboto', sans-serif;
+            font-size: 0.88rem;
+            font-weight: 600;
+            text-decoration: none;
+            transition: transform 0.2s ease, box-shadow 0.2s ease, background-color 0.2s ease;
+        }
+
+        .highlight-btn-primary {
+            flex: 1 1 auto;
+            background: linear-gradient(135deg, #0b3b82, #1a5bb8);
+            color: #ffffff;
+            box-shadow: 0 4px 12px rgba(11, 59, 130, 0.22);
+        }
+
+        .highlight-btn-primary:hover {
+            transform: translateY(-1px);
+            box-shadow: 0 6px 16px rgba(11, 59, 130, 0.3);
+        }
+
+        .highlight-btn-secondary {
+            flex: 1 1 auto;
+            background: #ffffff;
+            color: #0b3b82;
+            border: 1px solid rgba(11, 59, 130, 0.25);
+        }
+
+        .highlight-btn-secondary:hover {
+            background: #f0f6fd;
+        }
+
+        /* Lightbox modal for notification image */
+        .highlight-lightbox {
+            position: fixed;
+            inset: 0;
+            z-index: 99998;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            background: rgba(6, 26, 56, 0.82);
+            opacity: 0;
+            visibility: hidden;
+            transition: opacity 0.25s ease, visibility 0.25s ease;
+        }
+
+        .highlight-lightbox.is-open {
+            opacity: 1;
+            visibility: visible;
+        }
+
+        .highlight-lightbox-content {
+            position: relative;
+            max-width: min(860px, 95vw);
+            max-height: 90vh;
+            background: #ffffff;
+            border-radius: 14px;
+            padding: 12px;
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+        }
+
+        .highlight-lightbox-content img {
+            display: block;
+            max-width: 100%;
+            max-height: calc(90vh - 24px);
+            border-radius: 8px;
+        }
+
+        .highlight-lightbox-close {
+            position: absolute;
+            top: -12px;
+            right: -12px;
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            border: 2px solid #ffffff;
+            background: #0b3b82;
+            color: #ffffff;
+            font-size: 1rem;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+        }
+
+        @media (max-width: 1180px) {
+            .highlights-layout-grid {
+                grid-template-columns: 340px minmax(0, 1fr);
+            }
+        }
+
+        @media (max-width: 992px) {
+            .highlights-layout-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
         @media (max-width: 768px) {
             .promo-video-section {
                 padding: 20px 15px;
@@ -1660,7 +2043,10 @@
             .promo-video-title {
                 font-size: 1rem;
             }
-            .split-panel-section { grid-template-columns: 1fr !important; }
+            .highlights-main-column .slider-container {
+                height: 340px;
+                border-radius: 15px;
+            }
         }
     </style>
 </head>
@@ -1825,51 +2211,134 @@
             </div>
         </nav>
         
-        <!-- Student Achievements & Upcoming Events -->
-        <div class="split-panel-section" style="display:grid; grid-template-columns:1fr 1fr; gap:20px; margin-bottom:28px;">
+        <!-- Important Highlights (Left) + Achievements, Events & Intro Video (Right) -->
+        <div class="highlights-layout-grid">
+            <!-- Left Side: Important Highlights -->
+            <aside class="important-highlights-card" id="importantHighlights" aria-labelledby="importantHighlightsHeading">
+                <div class="important-highlights-header">
+                    <div class="important-highlights-title-wrap">
+                        <i class="fas fa-bullhorn" aria-hidden="true"></i>
+                        <h2 class="important-highlights-heading" id="importantHighlightsHeading">Important Highlights</h2>
+                    </div>
+                    <span class="highlights-live-badge">New</span>
+                </div>
 
-        <!-- Left: Student Achievements -->
-        <div style="background:#fff; border-radius:14px; overflow:hidden; box-shadow:0 4px 16px rgba(11,59,130,0.1); border:1px solid rgba(52,152,219,0.15);">
-        <div style="display:flex; align-items:center; gap:10px; padding:14px 18px; border-bottom:1px solid rgba(52,152,219,0.2);">
-            <i class="fas fa-trophy" style="color:#185fa5; font-size:18px;"></i>
-            <span style="font-size:1rem; font-weight:700; color:#0c447c;">Student Achievements</span>
-        </div>
-        <img src="images/siddhesh_soham_AIML.jpeg"
-                alt="Siddhesh and Soham AIML"
-                style="width:70%; display:block; object-fit:cover; align-self:center; margin:20px auto;">
-        </div>
+                <div class="important-highlights-body">
+                    <article class="highlight-news-item">
+                        <span class="highlight-news-tag">
+                            <i class="fas fa-medal" aria-hidden="true"></i>
+                            Recruitment Notification
+                        </span>
 
-        <!-- Right: Upcoming Events -->
-        <div style="background:#fff; border-radius:14px; overflow:hidden; box-shadow:0 4px 16px rgba(11,59,130,0.1); border:1px solid rgba(52,152,219,0.15);">
-        <div style="display:flex; align-items:center; gap:10px; padding:14px 18px; border-bottom:1px solid rgba(59,109,17,0.2);">
-            <i class="fas fa-calendar-alt" style="color:#185fa5; font-size:18px;"></i>
-            <span style="font-size:1rem; font-weight:700; color:#0c447c;">Upcoming Events</span>
-        </div>
-        <img src="images/kashaf shaikh.jpeg"
-                alt="Upcoming Event Poster"
-                style="width:65%; display:block; object-fit:cover; align-self:center; margin:20px auto;">
-        </div>
+                        <h3 class="highlight-news-title">
+                            UPSC Combined Defence Services Examination (I), 2027 (CDS-I)
+                        </h3>
 
-        </div>
+                        <p class="highlight-news-lead">
+                            Union Public Service Commission (UPSC) has announced the Combined Defence Services Examination (I), 2027, for recruitment to the following academies:
+                        </p>
 
-        <!-- Promotional Video -->
-        <div class="promo-video-section">
-            <p class="promo-video-title">
-                <i class="fas fa-play-circle"></i>
-                Introduction of "विजिगीषा" cell
-            </p>
-            <div class="promo-video-wrapper">
-                <iframe
-                    src="https://drive.google.com/file/d/1SelUq51Kgh2n7UPYcdOV9_6zeHdAbAE-/preview"
-                    allow="autoplay; fullscreen"
-                    loading="lazy"
-                    title="Purpose of विजिगीषा Cell"
-                ></iframe>
-            </div>
-        </div>
+                        <div class="highlight-poster-box" id="cdsPosterTrigger" role="button" tabindex="0" aria-label="View full UPSC CDS-I 2027 vacancy notification table">
+                            <img src="images/upsc-cds-1-2027.jpg" alt="UPSC Combined Defence Services Examination (I), 2027 Academy-wise Vacancies Table">
+                            <span class="highlight-poster-hint">
+                                <i class="fas fa-search-plus" aria-hidden="true"></i>
+                                Click image to enlarge
+                            </span>
+                        </div>
 
-        <!-- Image Slider Section -->
-        <section class="image-slider-section">
+                        <div class="highlight-block">
+                            <h4 class="highlight-block-title">
+                                <i class="fas fa-thumbtack" aria-hidden="true"></i>
+                                Academy-wise Vacancies
+                            </h4>
+                            <ul class="highlight-vacancy-list">
+                                <li>
+                                    <span>Indian Military Academy (IMA), Dehradun</span>
+                                    <span class="highlight-vacancy-count">100</span>
+                                </li>
+                                <li>
+                                    <span>Indian Naval Academy (INA), Ezhimala</span>
+                                    <span class="highlight-vacancy-count">26</span>
+                                </li>
+                                <li>
+                                    <span>Air Force Academy (AFA), Hyderabad</span>
+                                    <span class="highlight-vacancy-count">32</span>
+                                </li>
+                                <li>
+                                    <span>Officers’ Training Academy (OTA), Chennai (Men)</span>
+                                    <span class="highlight-vacancy-count">275</span>
+                                </li>
+                                <li>
+                                    <span>Officers’ Training Academy (OTA), Chennai (Women)</span>
+                                    <span class="highlight-vacancy-count">18</span>
+                                </li>
+                            </ul>
+                            <div class="highlight-total-row">
+                                <span>Total Vacancies</span>
+                                <span>451</span>
+                            </div>
+                        </div>
+
+                        <div class="highlight-dates-block">
+                            <h4 class="highlight-block-title">
+                                <i class="fas fa-calendar-alt" aria-hidden="true"></i>
+                                Important Dates
+                            </h4>
+                            <ul class="highlight-dates-list">
+                                <li>
+                                    <span>Notification Release</span>
+                                    <strong>2 Dec 2026</strong>
+                                </li>
+                                <li>
+                                    <span>Online Application Begins</span>
+                                    <strong>2 Dec 2026</strong>
+                                </li>
+                                <li>
+                                    <span>Last Date to Apply</span>
+                                    <strong>22 Dec 2026</strong>
+                                </li>
+                            </ul>
+                        </div>
+
+                        <p class="highlight-advisory-note">
+                            <i class="fas fa-award" aria-hidden="true"></i>
+                            <span>An excellent opportunity for young graduates aspiring to build a career in the Indian Armed Forces. Interested candidates should read the official UPSC notification carefully and apply within the prescribed deadline.</span>
+                        </p>
+
+                        <div class="highlight-actions">
+                            <a href="https://upsconline.nic.in" target="_blank" rel="noopener noreferrer" class="highlight-btn-primary">
+                                <i class="fas fa-external-link-alt" aria-hidden="true"></i>
+                                Apply Online
+                            </a>
+                            <a href="https://upsc.gov.in" target="_blank" rel="noopener noreferrer" class="highlight-btn-secondary">
+                                <i class="fas fa-file-alt" aria-hidden="true"></i>
+                                UPSC Official
+                            </a>
+                        </div>
+                    </article>
+                </div>
+            </aside>
+
+            <!-- Right Side: Intro Video & Gallery Slider -->
+            <div class="highlights-main-column">
+                <!-- Promotional Video -->
+                <div class="promo-video-section">
+                    <p class="promo-video-title">
+                        <i class="fas fa-play-circle"></i>
+                        Introduction of "विजिगीषा" cell
+                    </p>
+                    <div class="promo-video-wrapper">
+                        <iframe
+                            src="https://drive.google.com/file/d/1SelUq51Kgh2n7UPYcdOV9_6zeHdAbAE-/preview"
+                            allow="autoplay; fullscreen"
+                            loading="lazy"
+                            title="Purpose of विजिगीषा Cell"
+                        ></iframe>
+                    </div>
+                </div>
+
+                <!-- Image Slider Section -->
+                <section class="image-slider-section">
             <div class="slider-container">
                 <!-- Previous Arrow -->
                 <button class="slider-arrow prev-arrow" aria-label="Previous image">
@@ -2081,6 +2550,8 @@
                 </div>
             </div>
         </section>
+            </div>
+        </div>
 
         <!-- UPDATED VISION SECTION - Now with unique standout design -->
         <section class="vision-section" id="vision">
@@ -2297,6 +2768,16 @@
         </div>
     </footer>
     
+    <!-- Highlight Notification Lightbox -->
+    <div class="highlight-lightbox" id="highlightLightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="UPSC CDS-I 2027 Notification Image">
+        <div class="highlight-lightbox-content">
+            <button type="button" class="highlight-lightbox-close" id="highlightLightboxClose" aria-label="Close enlarged image">
+                <i class="fas fa-times"></i>
+            </button>
+            <img src="images/upsc-cds-1-2027.jpg" alt="UPSC Combined Defence Services Examination (I), 2027 Academy-wise Vacancies Table">
+        </div>
+    </div>
+
     <script src="js/main.js"></script>
     
     <script>
@@ -2523,6 +3004,51 @@
         if (autoplayToggle) autoplayToggle.addEventListener('click', toggleAutoplay);
 
         startAutoplay();
+
+        // Important Highlights poster lightbox
+        const cdsPosterTrigger = document.getElementById('cdsPosterTrigger');
+        const highlightLightbox = document.getElementById('highlightLightbox');
+        const highlightLightboxClose = document.getElementById('highlightLightboxClose');
+
+        function openHighlightLightbox() {
+            if (!highlightLightbox) return;
+            highlightLightbox.classList.add('is-open');
+            highlightLightbox.setAttribute('aria-hidden', 'false');
+        }
+
+        function closeHighlightLightbox() {
+            if (!highlightLightbox) return;
+            highlightLightbox.classList.remove('is-open');
+            highlightLightbox.setAttribute('aria-hidden', 'true');
+        }
+
+        if (cdsPosterTrigger) {
+            cdsPosterTrigger.addEventListener('click', openHighlightLightbox);
+            cdsPosterTrigger.addEventListener('keydown', (e) => {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    openHighlightLightbox();
+                }
+            });
+        }
+
+        if (highlightLightboxClose) {
+            highlightLightboxClose.addEventListener('click', closeHighlightLightbox);
+        }
+
+        if (highlightLightbox) {
+            highlightLightbox.addEventListener('click', (e) => {
+                if (e.target === highlightLightbox) {
+                    closeHighlightLightbox();
+                }
+            });
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'Escape' && highlightLightbox && highlightLightbox.classList.contains('is-open')) {
+                closeHighlightLightbox();
+            }
+        });
     </script>
 </body>
 </html> 
